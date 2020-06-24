@@ -1,5 +1,7 @@
 # Code revisioning with `git`
 
+The current version can be found [here](https://github.com/bilbopingouin/docs-git/blob/master/docs/Git.md).
+
 ### Table of content
 
 
